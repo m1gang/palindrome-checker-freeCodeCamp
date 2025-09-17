@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin:0;
+  box-sizing:border-box;
+  font-family: "Roboto Condensed", serif;
+}
+
+body{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:100vh;
+  background:radial-gradient(at center top, rgb(61, 78, 74), rgb(36, 36, 39), rgb(4, 3, 4));
+  
+}
+
+
+.div-palindrome{
+  margin:0;
+  text-align:center;
+}
+
+h1{
+  color:white;
+  padding:0px 0px;
+  margin-bottom:20px;
+}
+
+.check-palindrome{
+  padding:10px;
+  background:#dfdbdbe9;
+  max-width:450px;
+  border-radius:5px;
+  backdrop-filter: blur(5px);
+}
+
+.check-palindrome p{
+  padding:15px 0 0 0;
+  font-size:18px;
+}
+
+input{
+  width:70%;
+  background:rgba(0, 0, 0, 0.116);
+  border:none;
+  height:50px;
+  text-align:center;
+  border-radius:5px 0 0 5px;
+  font-weight: 200;
+  font-size:20px;
+}
+
+button{
+  width:30%;
+  height:50px;
+  border:none;
+  background:rgb(36, 36, 39);
+  border-radius:0 5px 5px 0;
+  color:white;
+  font-weight: 200;
+  transition:0.4s ease;
+  cursor:pointer;
+}
+
+button:hover{
+  font-weight: 800;
+  transition:0.4s ease;
+  background:rgb(7, 55, 43);
+}
+
+.form-palindrome{
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ margin:20px 20px;
+}
+
+.info-palindromo{
+  margin-top:30px;
+  padding:10px;
+  background:#fcc40be5;
+  max-width:450px;
+  border-radius:5px;
+}
+
+.value{
+  color:rgb(255, 255, 255);
+  font-weight:800;
+  font-size:20px
+}
+
+#result{
+background:rgb(36, 36, 39);
+color:white;
+padding:5px;
+border-radius:5px;
+display:none;
+margin:0 20px;
+}
