@@ -22,14 +22,14 @@ La aplicación permite verificar si una palabra o frase es un **palíndromo** (s
 ---
 
 ## Estructura del Proyecto
+
+```
 Palindrome-Checker/
 ├── index.html # Página principal
 ├── script.js # Lógica de la aplicación
 ├── styles.css # Estilos CSS
 └── README.md # Documentación del proyecto
-
-yaml
-Copiar código
+```
 
 ---
 
